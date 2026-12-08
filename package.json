@@ -1,6 +1,6 @@
 {
 	"name": "s3-lite-installer",
-	"version": "3.1.0-v3alpha",
+	"version": "3.1.0-v3beta",
 	"description": "SistemaDeAtualizacao",
 	"main": "src/main.js",
 	"scripts": {
